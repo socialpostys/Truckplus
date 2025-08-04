@@ -1,22 +1,19 @@
 import React, { useState,useEffect } from 'react';
 import './ContactPage.css'; // Your custom styles
 import saudiBanner from '../assets/saudi.webp';
-import desertTruck from '../assets/desserttruck.png'; // Update with your actual image path
+
 import building from '../assets/building.webp'; // Update with your actual image path
 import dubaiHub from '../assets/dubai.jpg';
-import Slider from "react-slick";
-import { FaStar } from "react-icons/fa";
-import { FaArrowLeft, FaArrowRight } from "react-icons/fa";
-import 'slick-carousel/slick/slick.css';
+
 import 'slick-carousel/slick/slick-theme.css';
-import emailjs from "@emailjs/browser";
+
 
 import LTenergy  from "../assets/logo/LTenergy.jpeg";
-import alfanar from "../assets/logo/alfanar.jpeg";
+
 import cargo from "../assets/logo/cargo.png";
 import dun from "../assets/logo/db.jpeg";
 import mawani from "../assets/logo/mawani.jpeg"; 
-const brandLogos = [LTenergy,alfanar, cargo,dun];// Update with your actual image path
+
 const testimonials = [
   {
     name: "Yahya Abdulaziz",

@@ -152,7 +152,7 @@ const [formData, setFormData] = useState({
     setQuoteTotal(basePrice);
   };
 
-  const handleSubmit = (e) => {
+  const handleQuoteSubmit  = (e) => {
     e.preventDefault();
     calculateQuote();
     // You can console.log(formData) here or send it to an API
@@ -328,7 +328,7 @@ products within given timeframe, every single time.</p>
         <div className="quote-form">
           <h2>Get a Quote</h2>
           <p>Please fill in the details to receive a tailored quote for your shipping needs.</p>
-          <form className="form-grid" onSubmit={handleSubmit}>
+          <form className="form-grid" onSubmit={handleQuoteSubmit }>
   <input type="text" name="name" placeholder="Your name" value={formData.name} onChange={handleChange} required />
   <input type="email" name="email" placeholder="Your email address" value={formData.email} onChange={handleChange} required />
 
@@ -430,7 +430,7 @@ products within given timeframe, every single time.</p>
         </section>
     
   <section className="contact-section">
-  <div className="contact-card" onSubmit={handleServiceContactSubmit}>
+  <div className="contact-card"  onsubmit={handleSubmit}>
     <h2>Get in Touch</h2>
     <form className="contact-form">
       <div className="form-group">
