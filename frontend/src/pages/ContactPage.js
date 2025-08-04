@@ -204,9 +204,9 @@ const handleSubmit = async (e) => {
     </div>
      <div class="branch-contact-card">
       <h3>Contact Us</h3>
-      <p><strong>Address:</strong> King Abdulaziz Road, Riyadh, Saudi Arabia</p>
-      <p><strong>Phone:</strong> +966-123-456-789</p>
-      <p><strong>Email:</strong>contact@truckplus.sa</p>
+      <p><strong>Address:</strong> 8653 almrooj 2, king khaled bn abdulazizi 82633,Jizan</p>
+      <p><strong>Phone:</strong> +966-50-483-0785</p>
+      <p><strong>Email:</strong>info@truckplus.sa</p>
     </div>
 
     <div class="branch-card">

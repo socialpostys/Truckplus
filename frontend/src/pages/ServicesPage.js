@@ -475,10 +475,11 @@ products within given timeframe, every single time.</p>
         <button type="submit">Submit Now</button>
       </div>
       <div className="contact-details full-width">
-  <h4>Saudi Arabia</h4>
-  <p><strong>Email:</strong>  info@truckplus.sa</p>
-  <p><strong>TruckPlus Email:</strong> support@truckplus.com</p> {/* Replace with your actual */}
-  <p><strong>Phone:</strong> +966-123-456-789 </p>
+  <h4>Jizan</h4>
+  <p><strong>Address:</strong>  8653 almrooj 2, king khaled
+bn abdulazizi 82633</p>
+  <p><strong> Email:</strong> info@truckplus.sa</p> {/* Replace with your actual */}
+  <p><strong>Phone:</strong> +966-50-483-0785 </p>
   
 </div>
     </form>

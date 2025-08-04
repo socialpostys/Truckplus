@@ -10,7 +10,7 @@ const TopBar = () => {
       </div>
       <div className="topbar-right">
         <Phone size={16} style={{ marginRight: '6px' }} />
-        <span>Call Us: +966-123-456-789 </span>
+        <span>Call Us: +966-50-483-0785 </span>
       </div>
     </div>
   );
