@@ -6,7 +6,7 @@ require("dotenv").config();
 const app = express();
 app.use(cors(
   {
-  origin: "https://truckplus.vercel.app", // ✅ Allow Vercel frontend
+  origin: "https://truckplus.vercel.app",
   methods: ["GET", "POST", "OPTIONS"],
   allowedHeaders: ["Content-Type"]
   }
