@@ -12,7 +12,7 @@ const WhatsAppChat = () => {
 
   const sendMessage = () => {
     if (!message.trim()) return;
-    const phoneNumber = "6381967267"; // ✅ Replace with your number
+    // const phoneNumber = ""; 
     const encodedMessage = encodeURIComponent(message);
     const whatsappURL = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
     window.open(whatsappURL, "_blank");
